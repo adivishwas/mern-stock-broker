@@ -9,7 +9,7 @@ const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
     <div>
-      <h1>Hallo, Ich bin Aditya</h1>
+      
       <HomePage/>
     </div>
     
