@@ -24,3 +24,68 @@ footer a {
 footer a:hover { 
   color: #387ed1; 
 }
+
+#supportHero{
+  background-color:rgb(56, 126, 209);
+  color: white;
+}
+
+#supportHero .row{
+  max-width: 1240px;
+  margin: 30px auto 0 !important;
+}
+
+#supportHero h1 {
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+#supportHero input {
+  width: 100%;
+  box-sizing: border-box;
+
+  padding: 25px 30px;
+  margin-top: 15px;
+
+  font-size: 18px;
+  border-radius: 7px;
+  border: none;
+  outline: none;
+}
+
+#supportHero .col-6:first-child a {
+  display: inline-block;
+  margin-top: 25px;
+  margin-right: 25px;
+}
+
+#supportHero h2 {
+  font-size: 30px;
+  font-weight: 500;
+}
+
+#supportHero li {
+  margin-bottom: 20px;
+}
+#supportHero a{
+  color: white;
+  
+}
+
+#supportWrapper{
+  display:flex;
+  justify-content:space-between;
+  margin:0 auto;
+  align-items:center;
+  max-width:1240px;
+  padding:50px 30px;
+}
+
+#supportHero input{
+  padding: 20px 50px;
+  width: 100%;
+  font-size: 20px;
+  border-radius: 10px;
+  border: none;
+}
